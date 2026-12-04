@@ -1,2 +1,2 @@
 # Demographics:
-![Demographics Page]("respondent-gif.gif")
+![Demographics Page](respondent-gif.gif)
