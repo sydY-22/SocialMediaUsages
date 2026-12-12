@@ -1,15 +1,15 @@
 # Demographics:
-![Demographics Page](respondent-gif.gif)
+![Demographics Page](GIFs/respondent-gif.gif)
 
 
 # Patterns:
-![Patterns Page](patterns-gif.gif)
+![Patterns Page](GIFs/patterns-gif.gif)
 
 
 # Mental Health:
-![Mental Health Page](mental_health-gif.gif)
+![Mental Health Page](GIFs/mental_health-gif.gif)
 
 
 # Addiction:
-![Addiction Page](addiction-gif.gif)
+![Addiction Page](GIFs/addiction-gif.gif)
 
